@@ -5,8 +5,7 @@ import android.content.SharedPreferences
 
 class PrefManager private constructor(context: Context) {
 
-    private
-    val sharedPreferences: SharedPreferences
+    private val sharedPreferences: SharedPreferences
 
     companion object {
         private const val PREFS_FILENAME = "AuthAppPrefs"

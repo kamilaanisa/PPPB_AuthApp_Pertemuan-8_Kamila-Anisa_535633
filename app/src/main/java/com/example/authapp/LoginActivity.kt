@@ -3,10 +3,7 @@ package com.example.authapp
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import com.example.authapp.databinding.ActivityLoginBinding
 
 class LoginActivity : AppCompatActivity() {
@@ -50,7 +47,7 @@ class LoginActivity : AppCompatActivity() {
                 }else if (usernameInput == username && passwordInput == password ){
                     prefManager.setLoggedIn(true)
 
-                    var intent = Intent(this@LoginActivity, MainActivity::class.java)
+                    var intent = Intent(this@LoginActivity, ProfileActivity::class.java)
                     startActivity(intent)
                     finish()
                 }
